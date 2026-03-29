@@ -1,0 +1,11 @@
+# Node modules 
+node_modules/ 
+# Variables de entorno 
+.env 
+# Archivos de compilaci¢n 
+dist/ 
+.angular/ 
+# Logs 
+*.log 
+# Cache 
+.cache/ 
